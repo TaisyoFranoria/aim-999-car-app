@@ -1,0 +1,182 @@
+.new-trip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.new-trip-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.new-trip-form input {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: var(--text);
+  font-size: 15px;
+}
+
+.category-select {
+  display: flex;
+  gap: 10px;
+}
+
+.category-select button {
+  flex: 1;
+  background: var(--surface2);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  color: var(--text-muted);
+  font-size: 14px;
+  padding: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.category-select button.active {
+  border-color: var(--accent);
+  color: var(--text);
+  background: var(--surface);
+}
+
+.trip-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.trip-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.trip-card:hover {
+  border-color: var(--accent);
+}
+
+.trip-card-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.trip-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.trip-date {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.trip-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.trip-progress .progress-bar-wrap {
+  flex: 1;
+}
+
+.progress-bar-wrap {
+  background: var(--surface2);
+  border-radius: 100px;
+  height: 6px;
+  overflow: hidden;
+  margin-bottom: 4px;
+  position: relative;
+}
+
+.progress-bar-wrap.small {
+  margin-bottom: 0;
+}
+
+.progress-bar {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 100px;
+  transition: width 0.3s;
+}
+
+.progress-bar-wrap + span {
+  font-size: 13px;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.checklist-items {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 16px;
+}
+
+.checklist-items li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--surface);
+  border-radius: 8px;
+  padding: 10px 12px;
+  transition: opacity 0.15s;
+}
+
+.checklist-items li.checked {
+  opacity: 0.45;
+}
+
+.checklist-items li label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.checklist-items li input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.btn-delete-item {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0 4px;
+  line-height: 1;
+}
+
+.add-item-form {
+  display: flex;
+  gap: 8px;
+}
+
+.add-item-form input {
+  flex: 1;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: var(--text);
+  font-size: 14px;
+}
